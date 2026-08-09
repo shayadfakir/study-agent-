@@ -1,0 +1,12 @@
+{
+  "name": "study-assistant",
+  "version": "1.0.0",
+  "description": "Your personal study assistant - ask about subjects, assignments, and class schedules. Works offline without internet.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}

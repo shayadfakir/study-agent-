@@ -1,0 +1,198 @@
+{
+  "PCCO301": {
+    "name": "Theory of Computation",
+    "type": "Theory",
+    "credits": 3,
+    "scheme": "Lectures: 3 Hrs/Week | CIA: 40 | ESE: 60 | Total: 100",
+    "prerequisite": "Discrete Mathematics, Data Structures",
+    "units": [
+      {"unit": "I", "title": "Formal Language Theory and Finite Automata", "hours": 9, "topics": "Formal language, Alphabets, Strings, Finite Automata (FA), FSM, Regular Language, DFA/NFA, epsilon-NFA, Minimization of DFA, Moore/Mealy machines, Case Study: FSM for Traffic Signal, Vending Machine, Elevator, Sequence Detector"},
+      {"unit": "II", "title": "Regular Expressions", "hours": 9, "topics": "Operators of RE, Building RE, RE to NFA, NFA to DFA, DFA to RE (Arden's theorem), Pumping Lemma, Closure properties, Case Study: Text Search/Replace, Lexical analysis, Email/Password Validation"},
+      {"unit": "III", "title": "Context Free Grammar", "hours": 9, "topics": "CFG definition, Derivations, Parse trees, Ambiguous Grammar, Simplification of CFG, Chomsky Normal Form, Greibach Normal Form, Case Study: Parenthesis Match, Palindrome, XML/HTML Parsing"},
+      {"unit": "IV", "title": "Pushdown Automata & Linear Bounded Automata", "hours": 9, "topics": "PDA formal definition, Acceptance by Final State/Empty stack, NPDA, PDA-CFG equivalence, LBA, Context Sensitive Language, Case Study: Parsing Programming Languages"},
+      {"unit": "V", "title": "Turing Machines", "hours": 9, "topics": "TM Model, Formal Definition, Transition diagrams, Design of TM, Halting Problem, Chomsky Hierarchy, Decidable/Un-decidable Problems, P and NP Class, Case Study: Calculator Simulation, Caesar Cipher TM, Bubble Sort TM"}
+    ],
+    "textbooks": ["Hopcroft, Motwani, Ullman - Introduction to Automata Theory, Languages and Computation", "John Martin - Introduction to Languages of Theory of Computation"]
+  },
+  "PCCO302": {
+    "name": "Computer Network",
+    "type": "Theory",
+    "credits": 3,
+    "scheme": "Lectures: 3 Hrs/Week | CIA: 40 | ESE: 60 | Total: 100",
+    "prerequisite": "Computer Organization and Architecture, Digital Electronics and Logic Design",
+    "units": [
+      {"unit": "I", "title": "Introduction to Computer Network", "hours": 9, "topics": "LAN/MAN/WAN/PAN, Ad-hoc Network, SAN, Network Architectures (Client-Server, P2P, Zero Trust), Topologies, OSI/TCP-IP Model, Network Devices (Bridge, Switch, Router, Access Point, Smart NIC), Case Study: Switch/AP configuration, Network Automation"},
+      {"unit": "II", "title": "Logical Link and Medium Access Control Layer", "hours": 10, "topics": "Framing, Error Control (Parity, Hamming, CRC), Flow Control (Stop-Wait, Sliding Window), Channel Allocation, ALOHA, CSMA/CA, IEEE 802.3/802.11/802.15/802.16 Standards, CSMA/CD, Ethernet"},
+      {"unit": "III", "title": "Internet Layer", "hours": 9, "topics": "IPv4/IPv6, Subnetting, NAT, CIDR, ICMP, Routing (RIP, OSPF, BGP), Congestion control, QoS, MPLS, Distance Vector/Link State/Path Vector Routing, MANET Routing (AODV, DSR)"},
+      {"unit": "IV", "title": "Transport Layer", "hours": 9, "topics": "Berkley Sockets, Connection establishment/release, TCP and UDP, Flow control, Multiplexing, TCP Congestion Control, QoS, Differentiated services, Case Study: NS2 simulation"},
+      {"unit": "V", "title": "Application Layer", "hours": 8, "topics": "DNS, HTTP, FTP, TELNET, DHCP, SNMP, Network Performance (Throughput, Latency, Packet Loss), Email: SMTP/MIME/POP3, Case Study: SDN, 5G Network, Cloud Network"}
+    ],
+    "textbooks": ["Andrew S. Tenenbaum - Computer Networks", "Fourauzan B. - Data Communications and Networking"]
+  },
+  "PCCO303": {
+    "name": "Computer Network Laboratory",
+    "type": "Lab",
+    "credits": 1,
+    "scheme": "Practical: 2 Hrs/Week | CIA: 50 | Total: 50",
+    "assignments": [
+      {"num": 1, "dates": ["06-Jul-2026", "13-Jul-2026"], "task": "Part A: Setup a wired LAN using Switch. It includes preparation of cable, testing of cable using LAN tester, configure machines using IP addresses, testing using PING utility. Part B: Extend the same Assignment for Wireless using Access Point."},
+      {"num": 2, "dates": ["20-Jul-2026", "27-Jul-2026"], "task": "Write a program for error detection and correction for 7/8 bits ASCII codes using Hamming Codes using C/C++."},
+      {"num": 3, "dates": ["03-Aug-2026"], "task": "Write a program to demonstrate subnetting and find the subnet masks using C/C++/Java."},
+      {"num": 4, "dates": ["10-Aug-2026", "17-Aug-2026"], "task": "Write a program to simulate Go back N and Selective Repeat Modes of Sliding Window protocol using C/C++/Java."},
+      {"num": 5, "dates": ["24-Aug-2026", "31-Aug-2026"], "task": "Write a program using TCP socket for wired network for following using Java/Python or POSIX API: a. Say Hello to Each other b. File Transfer c. Calculator (Arithmetic)"},
+      {"num": 6, "dates": ["07-Sep-2026", "21-Sep-2026"], "task": "Write a program using UDP socket for wired network for following Java/Python or POSIX API: a. Say Hello to Each other b. File Transfer c. Calculator (Arithmetic)"},
+      {"num": 7, "dates": ["28-Sep-2026"], "task": "Study of Wireshark Packet Analyzer, TCPDump, iPerf, Netcat 3, and test with assignment 5 & 6."},
+      {"num": 8, "dates": ["05-Oct-2026"], "task": "Use of NS2- To create a network with three nodes and establish a TCP connection between node 0 and node 1 such that node 0 will send TCP packet to node 2 via node 1."},
+      {"num": 9, "dates": ["12-Oct-2026", "19-Oct-2026"], "task": "Configure RIP/OSPF/BGP routing algorithms using Cisco Packet Tracer, GNS3 EVE-NG, Mininet 2."},
+      {"num": 10, "dates": ["-"], "task": "Study of Network Automation Tools like Ansible, Python, Postman"},
+      {"num": 11, "dates": ["-"], "task": "Install and configure DHCP server."}
+    ],
+    "note": "Any 9 of 11 assignments to be performed. Completion/Part B presentation on 26-Oct-2026."
+  },
+  "PCCO304": {
+    "name": "Web Technology Laboratory",
+    "type": "Lab",
+    "credits": 2,
+    "scheme": "Practical: 4 Hrs/Week | CIA: 20 | ESE: 30 | Total: 50",
+    "assignments": [
+      {"num": 1, "task": "Write a program to design a responsive homepage (e.g. for an E-commerce or Hospital website) using HTML, CSS, and Bootstrap."},
+      {"num": 2, "task": "Create a dynamic To-do List web application using HTML, CSS, and JavaScript."},
+      {"num": 3, "task": "Write a JavaScript program to fetch data from a public API using Fetch and Async/Await. Display the results dynamically on a web page using DOM manipulation."},
+      {"num": 4, "task": "Develop a web-based application using TypeScript that involves user interaction and data display on the client side."},
+      {"num": 5, "task": "Create a React application using JSX with functional components. Pass data using props and manage state using the useState hook."},
+      {"num": 6, "task": "Write a React program that uses Axios to fetch data from a public or back-end API, displays the response in a component, and manages loading and error states on the front end."},
+      {"num": 7, "task": "Build a user registration form in React using controlled components. Implement basic validation for required fields and email format."},
+      {"num": 8, "task": "Create a simple PHP application that manages a list of students using CRUD operations (Create, Read, Update, Delete) and interact with a MySQL database through XAMPP."},
+      {"num": 9, "task": "Write code using Node.js and Express.js to create a back-end server. Create basic routes to serve static files and JSON data, then extend it to include a RESTful API with GET, POST, PUT, and DELETE operations for a student data object. Test all routes using Postman."},
+      {"num": 10, "task": "Connect a Node.js backend to MongoDB using Mongoose. Create a schema for student data and implement CRUD operations through Express.js routes. In addition, implement a serverless function (deployed on Vercel or Netlify) that connects to the same MongoDB database and provides read-only access to summary information, such as the total number of students or a list of top-performing students. This function should be accessible via a separate API endpoint and tested using Postman or browser."},
+      {"num": 11, "task": "Implement server-side user authentication with JWT and protected routes using Node.js, Express, MongoDB."},
+      {"num": 12, "task": "Create and deploy a full-stack application with a front-end in React, back-end in Express.js, and MongoDB as the database. Collaborate in a team to implement CRUD features and demonstrate the working project."}
+    ],
+    "note": "All assignments compulsory. Mini project in groups of max 4. Submit code + handwritten write-up + GitHub repo."
+  },
+  "PCCO305": {
+    "name": "Applied Data Structures and Algorithms Laboratory",
+    "type": "Theory+Lab",
+    "credits": 3,
+    "scheme": "Lectures: 1 Hr/Week + Practical: 2 Hrs/Week | CIA: 20 | ESE: 30 | Total: 50",
+    "assignments": [
+      {"num": 1, "task": "Implement a problem of number of zeroes. Statement: Given an array of 1s and 0s which has all 1s first followed by all 0s? Find the number of 0s. Count the number of zeroes in the given array"},
+      {"num": 2, "task": "Implement the problem of moving all zeroes to the end of array. Statement: Given an array of random numbers, Push all the zeroes of a given array to the end of the array."},
+      {"num": 3, "task": "Implement a problem of smallest number with at least no trailing zeroes in factorial. Statement: Given a number n. The task is to find the smallest number whose factorial contains at least n trailing zeroes."},
+      {"num": 4, "task": "Develop and implement a solution for the given problem using divide and Conquer approach. The project should be coded on a chosen programming platform and all code must be updated and maintained in a GitHub repository for version control and collaboration."},
+      {"num": 5, "task": "Implement a problem of activity selection problem with K persons. Statement: Given two arrays S[] and E[] of size N denoting starting and closing time of the shops and an integer value K denoting the number of people, the task is to find out the maximum number of shops they can visit in total if they visit each shop optimally based on the following conditions: A shop can be visited by only one person. A person cannot visit another shop if its timing collides with it."},
+      {"num": 6, "task": "Implement a problem of maximizing Profit by trading stocks based on given rate per day. Statement: Given an array arr[] of N positive integers which denotes the cost of selling and buying stock on each of the N days. The task is to find the maximum profit that can be earned by buying a stock on or selling all previously bought stocks on a particular day. [Sample writeup available on file]"},
+      {"num": 7, "task": "Implement a problem of minimum work to be done per day to finish given tasks within D days problem. Statement: Given an array task [] of size N denoting amount of work to be done for each task, the problem is to find the minimum amount of work to be done on each day so that all the tasks can be completed in at most D days. Note: On one day work can be done for only one task."},
+      {"num": 8, "task": "CIA 2 -Capstone Project: Develop and implement a solution for the given problem using a greedy approach. The project should be coded on a chosen programming platform and all code must be updated and maintained in a GitHub repository for version control and collaboration."},
+      {"num": 9, "task": "Implement Coin Change problem. Statement: - Given an integer array of coins [ ] of size N representing different types of currency and an integer sum, The task is to find the number of ways to make sum by using different combinations from coins[]."},
+      {"num": 10, "task": "Implement Subset Sum Problem. Statement:-Given a set of non-negative integers and a value sum, the task is to check if there is a subset of the given set whose sum is equal to the given sum."},
+      {"num": 11, "task": "Implement Check if it is possible to transform one string to another. Statement: - Given two strings s1 and s2 (all letters in uppercase). Check if it is possible to convert s1 to s2 by performing following operations. 1. Make some lowercase letters upper. 2. Delete all the lowercase letters"},
+      {"num": 12, "task": "CIA 3 -Capstone Project: Develop and implement a solution for the given problem using dynamic programming approach. The project should be coded on a chosen programming platform and all code must be updated and maintained in a GitHub repository for version control and collaboration."},
+      {"num": 13, "task": "Implement program to find all distinct subsets of a given set using Bit Masking Approach. Statement: - Given an array of integers arr[], The task is to find all its subsets. The subset cannot contain duplicate elements, so any repeated subset should be considered only once in the output."},
+      {"num": 14, "task": "Develop and implement a solution for the given problem using the Backtracking approach."},
+      {"num": 15, "task": "Develop and implement a solution for the given problem using the Branch and Bound approach."}
+    ],
+    "note": "Any 10 assignments + 5 capstone projects required."
+  },
+  "PECO311C": {
+    "name": "Applied Machine Learning for Industry Solutions",
+    "type": "Theory",
+    "credits": 3,
+    "scheme": "Lectures: 3 Hrs/Week | CIA: 40 | ESE: 60 | Total: 100",
+    "prerequisite": "Problem solving using Python, Application development using Python",
+    "units": [
+      {"unit": "I", "title": "Fundamentals of Applied Machine Learning", "hours": 9, "topics": "ML types (supervised/unsupervised/reinforcement), Linear algebra/calculus/probability basics, Data preprocessing, Linear/Logistic Regression, Decision Trees, SVM, overfitting/underfitting, cross-validation"},
+      {"unit": "II", "title": "Data Analysis and ML Techniques for Industrial Applications", "hours": 9, "topics": "EDA, Feature Engineering/Selection, Decision Trees, Random Forests, Gradient Boosting, K-Means, Hierarchical Clustering, DBSCAN"},
+      {"unit": "III", "title": "Designing and Implementing ML Solutions with Modern Tools", "hours": 9, "topics": "TensorFlow, PyTorch, Scikit-learn, Model development/training, Deployment (Flask REST APIs, Docker, AWS/Azure)"},
+      {"unit": "IV", "title": "Evaluation Metrics, Ethics, Societal Impact", "hours": 9, "topics": "Accuracy, precision, recall, F1-score, ROC-AUC, confusion matrix, Bias and Fairness in ML"},
+      {"unit": "V", "title": "Emerging Trends and Innovations", "hours": 9, "topics": "Foundation Models/Generative AI (GPT, BERT), Graph Neural Networks, Edge AI/On-device Learning, AI in climate/healthcare/agriculture"}
+    ],
+    "textbooks": ["Aurelien Geron - Hands-On Machine Learning with Scikit-Learn, Keras, TensorFlow", "Christopher Bishop - Pattern Recognition and Machine Learning"]
+  },
+  "PECO312C": {
+    "name": "Applied Machine Learning for Industry Solutions Laboratory",
+    "type": "Lab",
+    "credits": 1,
+    "scheme": "Practical: 2 Hrs/Week | CIA: 20 | ESE: 30 | Total: 50",
+    "assignments": [
+      {"num": 1, "dates": ["10-Jul-2026"], "task": "Data Cleaning and Visualization for Retail Sales Analysis - Given a retail sales dataset, perform data cleaning (handle missing values, normalize numerical features) and create visualizations (histograms, boxplots, correlation matrices) to explore seasonal patterns in sales"},
+      {"num": 2, "dates": ["17-Jul-2026"], "task": "Linear Regression for House Price Prediction - Build and evaluate a linear regression model to predict house prices based on size, location, number of rooms, and amenities. Evaluate the model."},
+      {"num": 3, "dates": ["31-Jul-2026", "24-Jul-2026"], "task": "Classification of Loan Applications Using Logistic Regression - Train a logistic regression model to predict whether a loan application will be approved or not based on applicant information. Evaluate using confusion matrix, precision, recall, F1-score, and ROC-AUC."},
+      {"num": 4, "dates": ["07-Aug-2026"], "task": "Credit Risk Assessment in Banking (Model Evaluation Metrics) - Develop a classification model to predict loan default using a real-world financial dataset. Evaluate the model using accuracy, precision, recall, F1 score, confusion matrix, and ROC-AUC to environments."},
+      {"num": 5, "dates": ["21-Aug-2026"], "task": "Real-time Fraud Detection System (Model Deployment & Efficiency) - Build and deploy a fraud detection model using logistic regression or XGBoost. Implement the model as a RESTful API and evaluate its inference time and memory usage under different loads."},
+      {"num": 6, "dates": ["28-Aug-2026"], "task": "Customer Churn Prediction using Decision Tree Classifier - Develop a Decision Tree classifier to predict whether a telecom customer is likely to churn based on usage statistics (call duration, plan type, complaints, billing issues, etc.). Evaluate the model using accuracy, confusion matrix, and F1 score. Visualize the tree for interpretability."},
+      {"num": 7, "dates": ["04-Sep-2026"], "task": "Email Spam Detection using Naive Bayes Classifier - Build a Naive Bayes classifier to classify emails as spam or not spam based on email text (subject, body content, etc.). Apply text preprocessing (tokenization, stop word removal) and TF-IDF vectorization."},
+      {"num": 8, "dates": ["18-Sep-2026"], "task": "Product Recommendation Category Classification using K-NN - Use K NN to classify products into categories (e.g., electronics, clothing, books) based on user ratings, reviews, and product metadata. Experiment with different values of K and distance metrics"},
+      {"num": 9, "dates": ["25-Sep-2026"], "task": "Handwritten Digit Recognition using Support Vector Machine (SVM) - Train an SVM classifier on the MNIST dataset to recognize handwritten digits (0-9). Perform hyperparameter tuning (kernel type, C value) and evaluate performance using precision and recall"},
+      {"num": 10, "dates": ["09-Oct-2026"], "task": "Bias Detection and Fairness Evaluation in Hiring Algorithms - Use a hiring dataset (e.g., UCI Adult Income dataset) to train a classification model for hiring decisions. Evaluate the model not only with traditional metrics (accuracy, F1-score, etc.) but also with fairness metrics (e.g., demographic parity, equal opportunity). Analyze the model's bias across gender and race groups and suggest mitigation strategies."},
+      {"num": 11, "dates": ["16-Oct-2026"], "task": "Edge AI for Smart Agriculture using TinyML - Implement a lightweight ML model (e.g., decision tree or quantized neural net) that can run on an edge device like Arduino or Raspberry Pi to detect crop disease or monitor soil moisture levels. Explore deployment using TensorFlow Lite and evaluate model performance under limited compute and memory conditions."}
+    ],
+    "note": "Complete any 8 of 11 assignments. Term Work: 25 marks, Practical Exam: 50 marks."
+  },
+  "MDCO321": {
+    "name": "Internet of Things",
+    "type": "Lab",
+    "credits": 2,
+    "scheme": "Practical: 4 Hrs/Week | CIA: 20 | ESE: 30 | Total: 50",
+    "assignments": [
+      {"num": 1, "dates": ["07-Jul", "09-Jul", "14-Jul", "16-Jul-2026"], "task": "Assignment based on use of ESP8266 Node MCU/ESP32 CAM /Arduino Nano Microcontroller Board and installation of open source Arduino IDE."},
+      {"num": 2, "dates": ["21-Jul", "23-Jul", "28-Jul", "30-Jul-2026"], "task": "Assignment based on Designing a web interface to control connected Actuators remotely using ESP8266 Node MCU"},
+      {"num": 3, "dates": ["04-Aug", "06-Aug", "11-Aug", "13-Aug-2026"], "task": "Assignment based on monitoring Water Level of Tank using Float Sensor and uploads the data on Web Server."},
+      {"num": 4, "dates": ["18-Aug", "20-Aug", "25-Aug", "27-Aug-2026"], "task": "Assignment based on Cloud Server."},
+      {"num": 5, "dates": ["01-Sep", "03-Sep", "08-Sep", "10-Sep-2026"], "task": "Assignment based on GSM Module"},
+      {"num": 6, "dates": ["15-Sep", "17-Sep", "22-Sep", "24-Sep-2026"], "task": "Assignment based on RFID/NFC."},
+      {"num": 7, "dates": ["01-Oct", "06-Oct", "08-Oct", "13-Oct-2026"], "task": "Assignment based on Bluetooth Module"},
+      {"num": 8, "dates": ["15-Oct", "20-Oct", "22-Oct", "27-Oct-2026"], "task": "Mini Project - Solutions to Real World Problems."}
+    ]
+  },
+  "OECO331A": {
+    "name": "E-Business",
+    "type": "Theory (Open Elective II)",
+    "credits": 2,
+    "scheme": "Lectures: 2 Hrs/Week | CIA: 20 | ESE: 30 | Total: 50",
+    "prerequisite": "Basic knowledge of Information Technology",
+    "units": [
+      {"unit": "I", "title": "Introduction to E-Business", "hours": 10, "topics": "E-Business definition/scope, E-Commerce vs E-Business, Models (B2B, B2C, C2C, G2C), Revenue models, Benefits and limitations"},
+      {"unit": "II", "title": "E-Business Infrastructure", "hours": 10, "topics": "Internet/Intranet/Extranet, Web architecture, Mobile commerce, Cloud computing, E-Business dev lifecycle, Hosting options"},
+      {"unit": "III", "title": "E-Payment and Security", "hours": 10, "topics": "EPS (cards, wallets, NEFT, UPI, crypto), Security threats, Encryption, digital signature, SSL, firewalls, Cyber laws/IT Act, Risk management"}
+    ],
+    "textbooks": ["Ravi Kalakota, Andrew Whinston - Frontiers of Electronic Commerce", "Dave Chaffey - E-Business and E-Commerce Management"]
+  },
+  "SECO361": {
+    "name": "Corporate Readiness-I",
+    "type": "Lab (VSEC)",
+    "credits": 1,
+    "scheme": "Practical: 2 Hrs/Week | CIA: 20 | ESE: 30 | Total: 50",
+    "units": [
+      {"unit": "I", "title": "Placement Awareness & Resume Writing", "hours": 10, "topics": "Recruitment process, company categories, resume structure, ATS optimization, cover letters, video resumes"},
+      {"unit": "II", "title": "Group Discussion & Analytical Reasoning I", "hours": 10, "topics": "GD tips/dos-donts, Data Interpretation, Data Sufficiency, Dices/Cubes/Clocks/Calendars, Logical Connectives"},
+      {"unit": "III", "title": "Quantitative Aptitude I & Verbal Reasoning I", "hours": 10, "topics": "Percentage, SI/CI, Profit/Loss, Discount, Linear/Quadratic Equations, Reading Comprehension, Sentence Correction"}
+    ]
+  },
+  "SECO365": {
+    "name": "Mini Project Skill Enhancement Course",
+    "type": "Lab (VSEC)",
+    "credits": 1,
+    "scheme": "Lectures: 2 Hrs/Week | CIA: 20 | ESE: 30 | Total: 50",
+    "assignments": [
+      {"num": 1, "hours": 10, "task": "Introduction (software development process, mvp, etc), handing out projects, squad formations, roles & responsibilities, how to make design document, plan for app/webapp development, Q&A, highlight what students can adopt, define future course of action, Presentations on design documents by groups, Development process best practices (by instructor) , (Agile, Jira continuation, Git, unit testing, automation test tools, coding best practices) (Local development, sprint planning for 1 group), Sprint demo local deployment by groups."},
+      {"num": 2, "hours": 10, "task": "REST API Development (Using any one of the language, Node/Express/Laravel/java), Express JS - A Node Js Framework, Introduction to No-SQL (MongoDB)"},
+      {"num": 3, "hours": 10, "task": "Introduction to AWS (Create EC2 Instance, S3 bucket, RDS, Load Balancer), Introduction to Azure (Create Web App, Virtual Machines, Load Balancer), Create Continues Deployment pipeline using Jenkins/Azure/Bitbucket (Any One), Deploy mini project on cloud for final assessment."}
+    ]
+  },
+  "HOCO391": {
+    "name": "Advanced Python Programming (AIML Honors)",
+    "type": "Theory",
+    "credits": 4,
+    "scheme": "Lectures: 4 Hrs/Week | CIA: 40 | ESE: 60 | Total: 100",
+    "prerequisite": "Python, Mathematical Foundations for AI/ML",
+    "units": [
+      {"unit": "I", "title": "Python IDEs", "hours": 12, "topics": "VS Code, PyCharm, Jupyter Notebook, Google Colab, Spyder, virtual environments via Anaconda"},
+      {"unit": "II", "title": "Built-in Data Structures, Functions and Files", "hours": 12, "topics": "Tuples, Lists, Sequence Functions, Dictionaries, List/set/dict comprehension, generator expressions, Functions (args/kwargs/lambda), File I/O"},
+      {"unit": "III", "title": "Itertools Modules", "hours": 12, "topics": "count, cycle, repeat, combinations, permutations, product, chain, islice, compress, filter, groupby"},
+      {"unit": "IV", "title": "Modules, Packages, Error Handling", "hours": 12, "topics": "Reusing code with modules, organizing into packages, try/except error handling"},
+      {"unit": "V", "title": "Python with Pandas", "hours": 12, "topics": "Pandas Series, DataFrame creation, select/add/drop rows-columns, groupby, join/merge/concat DataFrames, loc/iloc/filter/where"}
+    ],
+    "textbooks": ["Prateek Joshi - Artificial Intelligence with Python", "Wes McKinney - Python for Data Analysis"]
+  }
+}

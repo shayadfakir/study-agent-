@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!-- This is the user interface for the Study Assistant -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Assistant</title>
+  <style>
+    /* Basic styling to make everything look clean and nice */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: Segoe UI, system-ui, sans-serif;
+      font-size: 13px;
+      background: #1a1a2e; /* Dark blue background */
+      color: #eee;
+    }
+    
+    /* The top bar with the title and close button */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 10px;
+      background: #1a1a2e;
+      font-size: 12px;
+      color: #e6e6e6;
+    }
+    
+    /* The X button to close the window */
+    .close {
+      -webkit-app-region: no-drag;
+      background: none;
+      border: none;
+      color: #ff6b6b;
+      cursor: pointer;
+      font-size: 16px;
+      line-height: 1;
+      padding: 0 4px;
+    }
+    
+    /* The area where answers are displayed */
+    .answer {
+      -webkit-app-region: no-drag;
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+      line-height: 1.4;
+      word-break: break-word;
+      white-space: pre-wrap;
+      font-size: 12px;
+    }
+    
+    .answer.loading { color: #74c0fc; font-style: italic; }
+    .answer.error { color: #ff6b6b; }
+    
+    /* The input form at the bottom */
+    form {
+      -webkit-app-region: no-drag;
+      display: flex;
+      gap: 6px;
+      padding: 8px 10px 10px;
+      border-top: 1px solid #2d3748;
+    }
+    
+    /* The text input box */
+    input {
+      flex: 1;
+      min-width: 0;
+      padding: 6px 10px;
+      border: 1px solid #4a5568;
+      border-radius: 4px;
+      background: #2d3748;
+      color: #fff;
+      font-size: 12px;
+      outline: none;
+    }
+    
+    input:focus { border-color: #63b3ed; }
+    
+    /* The submit button */
+    button[type="submit"] {
+      padding: 6px 12px;
+      border: none;
+      border-radius: 4px;
+      background: #3182ce;
+      color: #fff;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    
+    button[type="submit"]:disabled { opacity: 0.5; cursor: wait; }
+  </style>
+</head>
+<body>
+  <!-- Header with title and close button -->
+  <div class="header">
+    <span>Study Assistant · Ctrl+Shift+Space</span>
+    <button class="close" type="button" title="Close">×</button>
+  </div>
+  
+  <!-- Where the answer appears -->
+  <div id="answer" class="answer">Ask about any subject, assignment, or class schedule.</div>
+  
+  <!-- Input form -->
+  <form id="form">
+    <input id="input" type="text" placeholder="e.g. next lecture" autocomplete="off" />
+    <button id="send" type="submit">Ask</button>
+  </form>
+
+  <!-- Load the renderer script that handles user interactions -->
+  <script src="renderer.js"></script>
+</body>
+</html>

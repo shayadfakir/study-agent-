@@ -1,0 +1,46 @@
+{
+  "Monday": [
+    {"time": "09:50", "subject": "OE-III-E-BUSINESS (CL-II)"},
+    {"time": "10:45", "subject": "ADSL-PMD-PGL Lab (BT2)"},
+    {"time": "13:15", "subject": "CNL-PNK-NW Lab (BT2)"},
+    {"time": "15:05", "subject": "SHORT RECESS"},
+    {"time": "15:25", "subject": "PE-I Elective (check your PE-I group: B1/B2 slot)"},
+    {"time": "17:15", "subject": "TY-BTECH HONORS-AIML-APP-222-PMD / TY-BTECH HONORS-DS-APP-208-SSG"}
+  ],
+  "Tuesday": [
+    {"time": "09:50", "subject": "CN (CL-I)"},
+    {"time": "10:45", "subject": "IOTL-TB-VIRTUSA Lab (BT2)"},
+    {"time": "13:15", "subject": "WTL-JNK-PRJ Lab (BT2)"},
+    {"time": "15:05", "subject": "SHORT RECESS"},
+    {"time": "15:25", "subject": "TOC (208)"},
+    {"time": "16:20", "subject": "TY-BTECH HONORS-AIML-APP-222-PMD / TY-BTECH HONORS-DS-APP-208-SSG"}
+  ],
+  "Wednesday": [
+    {"time": "09:50", "subject": "TOC (CL-I)"},
+    {"time": "10:45", "subject": "WTL-JNK-PRJ Lab (BT2)"},
+    {"time": "12:35", "subject": "PE-I Elective (check your PE-I group: B1/B2 slot)"},
+    {"time": "15:05", "subject": "SHORT RECESS"},
+    {"time": "15:25", "subject": "ADSL-PMD-PGL Lab (BT2)"}
+  ],
+  "Thursday": [
+    {"time": "09:50", "subject": "CR (405_IT)"},
+    {"time": "10:45", "subject": "CN (405_IT)"},
+    {"time": "11:40", "subject": "TOC (405_IT)"},
+    {"time": "12:35", "subject": "LUNCH BREAK"},
+    {"time": "13:15", "subject": "ADS (CELEBAL)"},
+    {"time": "14:10", "subject": "PE-I Elective (check your PE-I group: B1/B2 slot)"},
+    {"time": "15:05", "subject": "SHORT RECESS"},
+    {"time": "15:25", "subject": "IOTL-TB-VIRTUSA Lab (BT2)"},
+    {"time": "16:20", "subject": "OE-III-E-BUSINESS (CELEBAL)"}
+  ],
+  "Friday": [
+    {"time": "09:50", "subject": "MPSIL-SRD-PG Lab (BT2)"},
+    {"time": "12:35", "subject": "LUNCH BREAK"},
+    {"time": "13:15", "subject": "CR (208)"},
+    {"time": "14:10", "subject": "CN (208)"},
+    {"time": "15:05", "subject": "SHORT RECESS"},
+    {"time": "15:25", "subject": "PE-I Elective (check your PE-I group: B1/B2 slot)"},
+    {"time": "16:20", "subject": "MENTOR MEETING"}
+  ],
+  "Saturday": []
+}
